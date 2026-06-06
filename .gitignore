@@ -1,0 +1,12 @@
+node_modules/
+dist/
+
+# Keep folder structure but ignore generated content
+reports/*
+!reports/.gitkeep
+
+screenshots/*
+!screenshots/.gitkeep
+
+*.log
+.env

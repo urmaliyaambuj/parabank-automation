@@ -1,0 +1,25 @@
+{
+  "name": "parabank-automation",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript + BDD + POM automation for ParaBank signup and login flow",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "HEADLESS=false cucumber-js",
+    "test:report": "cucumber-js && npm run report:generate",
+    "report:generate": "ts-node src/support/generateReport.ts",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write src/**/*.ts features/**/*.feature"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.44.0",
+    "playwright": "^1.44.0"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.6.0",
+    "@cucumber/html-formatter": "^21.3.1",
+    "@types/node": "^20.14.0",
+    "multiple-cucumber-html-reporter": "^3.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
